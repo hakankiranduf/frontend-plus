@@ -1,0 +1,501 @@
+<!-- Html5 standartına  -->
+<!doctype html>
+
+<!-- Türkçe characters do not use these characters-->
+<!-- this page is in English -->
+<html lang="tr">
+  <head>
+    <!-- Turkçe characters is running-->
+    <meta charset="UTF-8" />
+
+    <!-- this page have responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Full Stack -3</title>
+
+    <!-- favicon -->
+    <!-- link:favicon ==> TAB -->
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+
+    <!-- other browser -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- Responsive Design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <!-- Required meta tags -->
+    <meta name="author" content="Msc Hakan Kıran" />
+    <meta name="designer" content="Msc Hakan Kıran" />
+    <meta name="copyright" content="Hakan Kıran" />
+    <meta name="owner" content="Hakan Kıran" />
+    <meta
+      name="description"
+      content="Html5,css3,js,react,bootstrap5,java core, spring boot,database(H2DB) "
+    />
+    <meta
+      name="keyword"
+      content="Html5,css3,js,react,bootstrap5,java core, spring boot,database "
+    />
+    <meta name="title" content="Full Stack Developer-3" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="robots" content="index, follow" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="google" content="notranslate" />
+    <meta name="revised" content="Monday, 1st January 2024, 5:00 pm" />
+    <meta name="language" content="Turkish" />
+    <meta name="url" content="https://www.spa4444.com.tr" />
+    <meta name="identifier-URL" content="" />
+    <meta name="coverage" content="Worldwide" />
+    <meta name="distribution" content="Global" />
+    <meta name="rating" content="General" />
+    <meta name="revisit-after" content="1 days" />
+    <meta name="google-site-verification" content="" />
+    <meta name="msvalidate.01" content="" />
+    <meta name="yandex-verification" content="" />
+    <meta name="alexaVerifyID" content="" />
+    <meta name="p:domain_verify" content="" />
+    <meta name="application-name" content="SPA-3(Single Page Application)" />
+    <meta name="msapplication-TileColor" content="#000000" />
+    <meta name="msapplication-TileImage" content="../../pictures/main1.jpg" />
+    <meta name="apple-mobile-web-app-title" content="SPA(Single Page Application)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- Google Font Fira Code -->
+    <!-- font-family: "Fira Code", monospace; -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Fira+Code:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- important dependencies -->
+    <!-- CDN -->
+    <!-- <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    /> -->
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css" />
+
+    <!-- NPM -->
+    <!-- jquery -->
+    <script src="./node_modules/jquery/dist/jquery.min.js"></script>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css" />
+
+    <!-- Font Awesome (npm ile) -->
+    <link rel="stylesheet" href="./node_modules/@fortawesome/fontawesome-free/css/all.min.css" />
+
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="./node_modules/animate.css/animate.min.css" />
+
+    <!-- jQuery UI GROUP -->
+    <!-- jquery  -->
+    <script src="./node_modules/jquery/dist/jquery.min.js"></script>
+
+    <!-- jQuery UI CSS -->
+    <link rel="stylesheet" href="./node_modules/jquery-ui/dist/themes/base/jquery-ui.css" />
+
+    <!-- jQuery UI JS -->
+    <script src="./node_modules/jquery-ui/dist/jquery-ui.min.js"></script>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="./styles/app.css" />
+  </head>
+
+  <body
+    id="body_id"
+    data-bs-spy="scroll"
+    data-bs-target="#navbar_second"
+    data-bs-offset="100"
+    tabindex="0"
+  >
+    <noscript>
+      Sizin tarayıcınızda JavaScript devre dışı bırakılmış. Lütfen JavaScript'i etkinleştirin ve
+      sayfayı yeniden yükleyin.
+    </noscript>
+    <!-- APP START CODE -->
+
+    <!-- NAVBAR FIRST -->
+    <!-- nav start code -->
+    <nav id="navbar_first" class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <div class="d-flex jsutify-content-between w-100">
+          <!-- LEFT -->
+          <ul class="nav navbar_first_left">
+            <!-- REGISTER -->
+            <li class="nav-item">
+              <a
+                href="#"
+                data-bs-toggle="modal"
+                data-bs-target="#register_id"
+                class="nav-link text-white small"
+                title="Kayıt Ol"
+              >
+                <i class="fa-solid fa-user-gear text-warning"></i>
+              </a>
+            </li>
+
+            <!-- LOGIN -->
+            <li class="nav-item">
+              <a
+                href="#"
+                data-bs-toggle="modal"
+                data-bs-target="#login_id"
+                class="nav-link text-white small"
+                title="Kayıt Ol"
+              >
+                <i class="fa-solid fa-user-lock text-primary"></i>
+              </a>
+            </li>
+
+            <!-- ADMIN PANEL -->
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white small" title="Admin Panel">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+              </a>
+            </li>
+
+            <!-- LOGOUT -->
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white small" title="Çıkış">
+                <i class="fa-solid fa-right-from-bracket"></i>
+              </a>
+            </li>
+          </ul>
+
+          <!-- CENTER -->
+           <ul class="nav navbar_first_center">
+                        <!-- FLAG (TR) -->
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white small" title="TR">
+                <img class="flag" src="./images/flag/tr.png" alt="tr" />
+              </a>
+            </li>
+
+            <!-- FLAG (EN) -->
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white small" title="EN">
+                <img class="flag" src="./images/flag/en.png" alt="tr" />
+              </a>
+            </li>
+           </ul>
+
+          <!-- RIGHT -->
+          <ul class="nav navbar_first_right">
+            <!-- SOCIAL MEDIA -->
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white small" title="Youtube">
+                <i class="fa-brands fa-youtube text-warning"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white small" title="Facebook">
+                <i class="fa-brands fa-facebook text-primary"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white small" title="GitHub">
+                <i class="fa-brands fa-github text-danger"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link text-white small" title="Linkedin">
+                <i class="fa-brands fa-linkedin text-primary"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Register Modal -->
+    <div
+      class="modal fade"
+      id="register_id"
+      tabindex="-1"
+      data-bs-backdrop="static"
+      data-bs-keyboard="false"
+      role="dialog"
+      aria-labelledby="modalTitleId"
+      aria-hidden="true"
+    >
+      <div
+        class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-sm"
+        role="document"
+      >
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalTitleId">Kayıt Ol</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">Body</div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            <button type="button" class="btn btn-primary">Submit</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div
+      class="modal fade"
+      id="login_id"
+      tabindex="-1"
+      data-bs-backdrop="static"
+      data-bs-keyboard="false"
+      role="dialog"
+      aria-labelledby="modalTitleId"
+      aria-hidden="true"
+    >
+      <div
+        class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-sm"
+        role="document"
+      >
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalTitleId">Giriş Yap</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">Body</div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            <button type="button" class="btn btn-primary">Submit</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- nav end code -->
+
+    <!-- NAVBAR SECOND -->
+    <!-- nav start code -->
+    <nav></nav>
+    <!-- nav end code -->
+
+    <!-- header start code -->
+    <header id="header_id">
+      <div class="header_overlay img_glare"></div>
+      <!-- div.container>div.row>div.col-12>h1{Full Stack-3 Eğitimine Hoşgeldiniz}+h4{Frontend & Backend & Database & Dockerize} -->
+      <div class="container h-100">
+        <div class="row h-100">
+          <div class="col-12 col-md-6 text-center">
+            <h1 class="display-3 text-uppercase shadow wow animate_zoomIn" data-wow-delay="0.6s">
+              Full Stack-3 Eğitimine Hoşgeldiniz
+            </h1>
+            <h5 class="wow animate_zoomIn" data-wow-delay="0.8s">
+              Frontend & Backend & Database & Dockerize
+            </h5>
+
+            <div class="header_link_container mt-2">
+              <a
+                href="http://www.linkedin.com"
+                title="Linkedin Aç"
+                class="header_link btn btn-lg btn-primary me-3 wow animate__fadeInLeft"
+                data-wow-delay="1s"
+              >
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+              <a
+                href="#"
+                title="GitHub Aç"
+                class="header_link btn btn-lg btn-dark me-3 wow animate__fadeInLeft"
+                data-wow-delay="1.5s"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a
+                href="#"
+                title="Youtube Aç"
+                class="header_link btn btn-lg btn-danger me-3 wow animate__fadeInLeft"
+                data-wow-delay="1.8s"
+              >
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+
+              <a
+                href="#"
+                title="Facebook Aç"
+                class="header_link btn btn-lg btn-warning me-3 wow animate__fadeInLeft"
+                data-wow-delay="2s"
+              >
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- header end code -->
+
+    <!-- main start code -->
+    <main>
+      <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloremque laboriosam corporis
+        odit similique maxime cum reiciendis magnam recusandae deleniti! Aut optio quis repellendus
+        laboriosam deleniti veniam illo delectus corrupti molestiae. Cupiditate, quam excepturi. At
+        soluta similique praesentium eum, accusamus omnis, suscipit earum deserunt eaque quo aperiam
+        sed reiciendis explicabo pariatur nihil quasi eius. Dolorem adipisci pariatur labore
+        cupiditate harum neque. Vero soluta magni eligendi sit saepe doloribus ea fuga consectetur
+        minus iure totam autem animi itaque numquam aliquam optio, facilis porro pariatur alias
+        culpa sed aut assumenda illum? Culpa, aut. Quasi tenetur mollitia praesentium animi placeat
+        dolor aperiam amet velit nemo est odio, aliquam, illo repellat ipsam assumenda voluptatem
+        quam quia quas eligendi soluta cum optio in distinctio libero? Aperiam! Eveniet, commodi
+        veritatis? Quis commodi architecto natus earum. Neque iusto dolores est adipisci molestias
+        officia, id officiis eum doloribus nulla enim distinctio perferendis voluptatum nisi dolorum
+        dolorem, numquam, quisquam voluptas? Id, accusamus repellat. Deleniti consequatur vel atque
+        assumenda odit ipsam ipsum pariatur aliquam ipsa a sint veritatis hic molestiae, cupiditate
+        suscipit tempora numquam eum aut delectus in. Consequuntur, ad corrupti! Ut repudiandae
+        minus temporibus, iusto facere maxime. Maxime, quae aspernatur. Quasi dolorum quo numquam
+        reiciendis vel maiores est molestiae asperiores et harum rerum quos dicta perspiciatis
+        omnis, commodi provident autem? Quis cumque sed rerum, deserunt ducimus consequatur magnam
+        alias adipisci accusamus ut tenetur. Itaque quae, possimus ipsum quidem omnis quisquam
+        consequatur sed delectus dignissimos! Alias repellendus deleniti similique animi voluptatum!
+        Amet impedit minima ducimus aspernatur magnam qui accusamus facilis odit eligendi, enim ex
+        magni cupiditate nihil libero, itaque incidunt. Itaque ullam quidem autem cum voluptatibus?
+        Quisquam iure doloribus repudiandae quia? Saepe, voluptatibus maxime quasi dolor tempore aut
+        alias molestiae a error dicta at impedit sapiente quia, nemo nobis ea! Iste, velit aut omnis
+        ad eligendi voluptate incidunt commodi modi voluptas.
+      </p>
+    </main>
+    <!-- main end code -->
+
+    <!-- footer start code -->
+    <footer id="footer_id" class="pt-5">
+      <div class="footer_container container">
+        <div class="row">
+          <!-- 1.sütun(SOL) Abone ol + Hakkımızda  -->
+          <div class="col-md-3 mb-4">
+            <h5 class="mt-3 footer_h5">Abone Ol</h5>
+            <img src="./images/footer.jpg" alt="company name" id="footer-logo" class="mb-3" />
+            <p class="footer_company_text">
+              Şirketimiz Yapay zeka , Sağlık, Otomasyon alanında öncü
+            </p>
+            <form action="" class="subscribe-form">
+              <div class="input-group">
+                <input type="email" class="form-control" placeholder="Email adresiniz" required />
+                <button type="submit" class="ms-2 btn btn-primary">Gönder</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- 2.sütun(ORTA) Abone ol + Hakkımızda  -->
+          <div class="col-md-4 mb-4 text-center">
+            <h5 class="mt-3 footer_h5">Hızlı Linkler</h5>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#">Ana Sayfa</a></li>
+              <li><a href="#">Hakkımızda</a></li>
+              <li><a href="#">Hizmetler</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">İletişim</a></li>
+            </ul>
+          </div>
+
+          <!-- 3.sütun(SAĞ) İletim  -->
+          <div class="col-md-5 mb-4">
+            <h5 class="mt-3 footer_h5">iletişim</h5>
+            <form action="" id="contact_form">
+              <div class="mb-3">
+                <label for="email"></label>
+                <input type="email" class="form-control" placeholder="Email" adresiniz="" />
+                <div class="mb-3">
+                  <label for="message"></label>
+                  <textarea
+                    name=""
+                    id=""
+                    class="form-control"
+                    rows="4"
+                    placeholder="Mesajınız"
+                  ></textarea>
+                  <div class="mt-3 mb-3">
+                    <button class="btn btn-danger" type="reset">Temizle</button>
+                    <button class="btn btn-primary" type="submit">Gönder</button>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer end code -->
+
+    <!-- &copy; copy_right start code -->
+    <div class="footer_bottom">&copy; 2024 - Tüm Hakları Saklıdır | Hamit Mızrak</div>
+    <!-- &copy; copy_right end code -->
+
+    <!-- backtotop start code -->
+    <a id="back_top_id" href="#body_id" title="Başa Dön">
+      <i class="fa-solid fa-circle-up"></i>
+    </a>
+    <!-- backtotop end code -->
+
+    <!-- APP END CODE -->
+    <!-- for bootstrap script -->
+    <script src="./node_modules/@popperjs/core/dist/umd/popper.min.js"></script>
+
+    <!-- bootstrap script -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+
+    <!-- Animasyon için script -->
+    <script src="./node_modules/wowjs/dist/wow.min.js"></script>
+
+    <!-- SweetAlert -->
+    <script src="./node_modules/sweetalert2/dist/sweetalert2.all.min.js"></script>
+
+    <!-- WOW init -->
+    <script>
+      new WOW({
+        boxClass: 'wow',
+        animateClass: 'animate__animated', // Animate.css v4 için zorunlu!
+        offset: 0,
+        mobile: true,
+        live: true,
+      }).init();
+    </script>
+    <!-- <script> new WOW(
+        {
+            boxClass: 'wow',      // default
+            animateClass: 'animated', // default
+            offset: 0,          // default
+            mobile: true,       // default
+            live: true        // default
+        }
+    ).init() </script> -->
+
+    <!-- Bootstrap CDN JavaScript Libraries -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- for Bootstrap CDN JavaScript Libraries -->
+    <!-- <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+      integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+      crossorigin="anonymous"
+    ></script> -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+
+    <!-- counterUp2 CDN (bundlersız kullanım için) -->
+    <script src="./node_modules/counterup2/dist/index.js"></script>
+
+    <!-- External JS -->
+    <script src="./scripts/app.js"></script>
+  </body>
+</html>
